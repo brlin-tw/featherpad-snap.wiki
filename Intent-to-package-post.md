@@ -1,5 +1,5 @@
 ## Maintenance
-* [Link to ITP post]()
+* [x] [Link to ITP post](https://github.com/tsujan/FeatherPad/issues/277)
 
 ## Intent to package: Snaps are universal Linux packages
 Dear maintainer(s), 
