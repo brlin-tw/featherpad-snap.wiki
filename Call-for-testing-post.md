@@ -14,7 +14,6 @@ or, in a terminal:
 
     # Install the snap #
     sudo snap install --channel=beta featherpad
-    #sudo snap install featherpad
     
     # Connect the snap to optional security confinement interfaces #
     ## For loading/saving files under `/mnt` and `/media` ##
