@@ -1,5 +1,5 @@
 ## Maintenance
-* [x] [The Snapcraft Forum](https://forum.snapcraft.io)
+* [x] [The Snapcraft Forum](https://forum.snapcraft.io/t/call-for-testing-featherpad/11714)
 * [ ] [Reddit r/ubuntu subreddit](https://www.reddit.com/r/Ubuntu)
 
 ## Call for testing: FeatherPad
