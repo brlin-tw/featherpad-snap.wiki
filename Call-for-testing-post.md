@@ -1,6 +1,6 @@
 ## Maintenance
 * [x] [The Snapcraft Forum](https://forum.snapcraft.io/t/call-for-testing-featherpad/11714)
-* [ ] [Reddit r/ubuntu subreddit](https://www.reddit.com/r/Ubuntu)
+* [x] [Reddit r/ubuntu subreddit](https://www.reddit.com/r/Ubuntu/comments/byboz8/call_for_testing_featherpad/)
 
 ## Call for testing: FeatherPad
 I would like to announce a call of testing for the unofficial FeatherPad snap.  FeatherPad is a lightweight Qt5 plain-text editor for Linux.
